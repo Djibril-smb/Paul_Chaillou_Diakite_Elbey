@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SmartChief\\Desktop\\SAE_2\\SAE_Boulagerie_P\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45FC6002-1BA2-4BB2-8A59-20F2D35B6062}|SAE_Boulagerie_P\\SAE_Boulagerie_P.csproj|c:\\users\\smartchief\\desktop\\sae_2\\sae_boulagerie_p\\sae_boulagerie_p\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FC6002-1BA2-4BB2-8A59-20F2D35B6062}|SAE_Boulagerie_P\\SAE_Boulagerie_P.csproj|solutionrelative:sae_boulagerie_p\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\SmartChief\\Desktop\\SAE_2\\SAE_Boulagerie_P\\SAE_Boulagerie_P\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SAE_Boulagerie_P\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\SmartChief\\Desktop\\SAE_2\\SAE_Boulagerie_P\\SAE_Boulagerie_P\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SAE_Boulagerie_P\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T01:59:46.851Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
